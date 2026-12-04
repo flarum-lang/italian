@@ -16,6 +16,8 @@ validation:
   boolean: 'Il campo :attribute deve essere vero o falso.'
   distinct: ':attribute contiene un valore duplicato.'
   exists: ':attribute selezionato non è valido.'
+  file_too_large: ':attribute è troppo largo.'
+  file_upload_failed: 'Caricamento :attribute fallito.'
   filled: 'Il campo :attribute è richiesto.'
   in: ':attribute selezionato non è valido.'
   not_in: 'Il valore selezionato per :attribute non è valido.'
