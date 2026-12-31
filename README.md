@@ -1,36 +1,97 @@
-![logo-ixhepxvy](https://user-images.githubusercontent.com/79002016/132468108-80e119fe-7d09-48a9-8657-9a199c19ad9a.png)
+# Italian language pack for [Flarum](https://flarum.org/)
+
+[![Latest Stable Version](https://img.shields.io/packagist/v/flarum-lang/italian?color=success&label=stable)](https://packagist.org/packages/flarum-lang/italian)
+[![License](https://img.shields.io/packagist/l/flarum-lang/italian)](https://packagist.org/packages/flarum-lang/italian)
+[![Total Downloads](https://img.shields.io/packagist/dt/flarum-lang/italian)](https://packagist.org/packages/flarum-lang/italian/stats)
+[![Monthly Downloads](https://img.shields.io/packagist/dm/flarum-lang/italian)](https://packagist.org/packages/flarum-lang/italian/stats)
+
+Italian translations for Flarum and popular extensions ([full list](#translation-status)). Requires Flarum <!-- flarum-version-start -->`1.0.0`<!-- flarum-version-stop --> or newer.
+
+[Leggi in italiano](https://github.com/flarum-lang/italian/blob/main/README-it.md)
+
+<!-- flarum-lines-start -->
+
+You are viewing the language pack for **Flarum 1.x**. You can check which version your forum uses on the dashboard of the admin panel.
+
+Does your forum use Flarum 2.x? [Go to the language pack for Flarum 2.x](https://github.com/flarum-lang/italian/tree/2.x).
+
+<!-- flarum-lines-stop -->
 
 
-# Pacchetto di traduzione italiana per Flarum ed estensioni di terze parti
+## Translating
 
-! Aggiorniamo il pacchetto di traduzioni anche più volte al giorno, oltre ad essere sincronizzato con Weblate, quindi l'elenco delle estensioni tradotte può essere più ampio :).
+**[Translate to Italian on Weblate](https://weblate.rob006.net/languages/it/flarum/)**
 
-Pacchetto di traduzione italiana per Flarum e relative estensioni in bundle più
-un vasto assortimento di estensioni di terze parti tradotte e pronte all'uso!
+Translations are made on Weblate, no coding or Git knowledge is needed. You can also open a pull request in [rob006-software/flarum-translations](https://github.com/rob006-software/flarum-translations/tree/master) (`master` branch, `translations/it/` directory). Do not edit translation files in this repository, they are generated and your changes would be overwritten.
 
-## Installazione
 
-```bash
+## Maintainers
+
+<!-- maintainers-start -->
+
+This language pack is maintained by [@justoverclockl](https://github.com/justoverclockl). New versions are published after a maintainer approves them, or automatically after about a week if nobody responds.
+
+<!-- maintainers-stop -->
+
+
+## Installation
+
+With [Composer](https://getcomposer.org/), in the directory of your forum:
+
+<!-- install-command-start -->
+
+```console
 composer require "flarum-lang/italian:*"
 ```
 
-## Aggiornamento
+<!-- install-command-stop -->
 
-```bash
+With [Extension Manager](https://github.com/flarum/extension-manager): find `flarum-lang/italian` in the admin panel and install it.
+
+Then enable the language pack in the admin panel. You can make it the default language on the *Basics* page.
+
+
+## Updating
+
+```console
 composer update flarum-lang/italian
 php flarum cache:clear
 ```
-[![Latest Stable Version](https://poser.pugx.org/flarum-lang/italian/v)](//packagist.org/packages/flarum-lang/italian) [![Total Downloads](https://poser.pugx.org/flarum-lang/italian/downloads)](https://packagist.org/packages/flarum-lang/italian) [![License](https://poser.pugx.org/justoverclock/lang-ita-extended/license)](//packagist.org/packages/justoverclock/lang-ita-extended)
 
-## Translation status for Flarum core
+After updating with Extension Manager, clear the cache in the admin panel: open the *Tools* menu on the dashboard and select *Clear Cache*.
+
+
+## Unstable version
+
+The unstable version has the newest translations, before they are reviewed and released. Install it with Composer:
+
+<!-- unstable-command-start -->
+
+```console
+composer require "flarum-lang/italian:1.x-dev|2.x-dev"
+php flarum cache:clear
+```
+
+<!-- unstable-command-stop -->
+
+To go back to stable releases, run the command from [Installation](#installation) and clear the cache.
+
+
+## Problems and suggestions
+
+Report them in [GitHub issues](https://github.com/flarum-lang/italian/issues) or on the [forum](https://discuss.flarum.org/d/40192).
+
+
+## Translation status
+
+### Flarum core
 
 | Component | Status |
 | --- | --- |
 | [Core](https://github.com/flarum/flarum-core) | [![Translation status](https://weblate.rob006.net/widgets/flarum/it/core/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/core/it/) |
 | Validation | [![Translation status](https://weblate.rob006.net/widgets/flarum/it/validation/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/validation/it/) |
 
-
-## Translation status for official extensions
+### Official extensions
 
 <!-- flarum-extensions-list-start -->
 
@@ -57,8 +118,7 @@ php flarum cache:clear
 
 <!-- flarum-extensions-list-stop -->
 
-
-## Translation status for Friends of Flarum extensions
+### Friends of Flarum extensions
 
 <!-- fof-extensions-list-start -->
 
@@ -129,8 +189,7 @@ php flarum cache:clear
 
 <!-- fof-extensions-list-stop -->
 
-
-## Translation status for community extensions
+### Community extensions
 
 <!-- various-extensions-list-start -->
 
@@ -308,8 +367,7 @@ php flarum cache:clear
 
 <!-- various-extensions-list-stop -->
 
-
-## Translation status for premium extensions
+### Premium extensions
 
 <!-- premium-extensions-list-start -->
 
@@ -334,3 +392,9 @@ php flarum cache:clear
 
 <!-- premium-extensions-list-stop -->
 
+
+## Credits
+
+This language pack is part of the [Flarum translations collective](https://github.com/rob006-software/flarum-translations).
+
+Translations of dates come from [Day.js](https://github.com/iamkun/dayjs/blob/v1.11.23/src/locale/it.js).
